@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Prathush | Product Manager</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="logo">VISHAL</a>
+            <ul class="nav-links">
+                <li><a href="#case-studies">Case Studies</a></li>
+                <li><a href="#analysis">Analysis</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <a href="https://www.linkedin.com/in/vishal-prathush-33596a212/" target="_blank" class="nav-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="mailto:tbm26vishal.prathush@mastersunion.org" class="nav-icon">
+                <i class="fas fa-envelope"></i>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-background"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-content">
+            <div class="hero-profile">
+                <img src="/profile.jpeg"
+                     alt="Vishal Prathush"
+                     class="profile-image"
+                     onerror="this.src='https://ui-avatars.com/api/?name=Vishal+Prathush&size=150&background=E50914&color=fff&bold=true'">
+            </div>
+            <span class="hero-badge">MU ORIGINAL</span>
+            <h1 class="hero-title">The Risk & Growth Architect</h1>
+            <div class="hero-meta">
+                <span class="match">98% Match</span>
+                <span class="year">2023-Present</span>
+                <span class="genre">Fintech & Strategy</span>
+            </div>
+            <p class="hero-description">
+                From the high-stakes world of <strong>Transaction Risk at Amazon</strong> to redesigning B2B payouts at <strong>Stripe</strong>,
+                this protagonist specializes in turning operational chaos into streamlined efficiency.
+                Now upskilling at <strong>Master's Union</strong>, ready to direct the next big product blockbuster.
+            </p>
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-primary">
+                    <i class="fas fa-play"></i> View Resume
+                </a>
+                <button class="btn btn-secondary" onclick="openBioModal()">
+                    <i class="fas fa-info-circle"></i> About Me
+                </button>
+            </div>
+            <div class="hero-skills">
+                <span class="skill-tag">Product Strategy</span>
+                <span class="skill-tag">Risk Management</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">JIRA</span>
+                <span class="skill-tag">Generative AI</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Row 1: Featured Case Studies -->
+        <section class="content-row" id="case-studies">
+            <h2 class="row-title">
+                <i class="fas fa-fire"></i> Trending Now: Featured Case Studies
+            </h2>
+            <div class="row-container">
+                <button class="scroll-btn scroll-left" onclick="scrollRow(this, 'left')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="cards-container" id="case-studies-cards">
+                    <!-- Cards populated by JavaScript -->
+                </div>
+                <button class="scroll-btn scroll-right" onclick="scrollRow(this, 'right')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Row 2: Market Analysis -->
+        <section class="content-row" id="analysis">
+            <h2 class="row-title">
+                <i class="fas fa-star"></i> Critically Acclaimed: Market Analysis
+            </h2>
+            <div class="row-container">
+                <button class="scroll-btn scroll-left" onclick="scrollRow(this, 'left')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="cards-container" id="analysis-cards">
+                    <!-- Cards populated by JavaScript -->
+                </div>
+                <button class="scroll-btn scroll-right" onclick="scrollRow(this, 'right')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Row 3: Experience -->
+        <section class="content-row" id="experience">
+            <h2 class="row-title">
+                <i class="fas fa-film"></i> Behind the Scenes: Experience
+            </h2>
+            <div class="row-container">
+                <button class="scroll-btn scroll-left" onclick="scrollRow(this, 'left')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="cards-container" id="experience-cards">
+                    <!-- Cards populated by JavaScript -->
+                </div>
+                <button class="scroll-btn scroll-right" onclick="scrollRow(this, 'right')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- Row 4: Education -->
+        <section class="content-row" id="education">
+            <h2 class="row-title">
+                <i class="fas fa-bookmark"></i> My List: Education & Certifications
+            </h2>
+            <div class="row-container">
+                <button class="scroll-btn scroll-left" onclick="scrollRow(this, 'left')">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <div class="cards-container" id="education-cards">
+                    <!-- Cards populated by JavaScript -->
+                </div>
+                <button class="scroll-btn scroll-right" onclick="scrollRow(this, 'right')">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal Overlay -->
+    <div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header" id="modal-header">
+                <div class="modal-header-content">
+                    <h1 class="modal-title" id="modal-title"></h1>
+                    <div class="modal-subtitle" id="modal-subtitle"></div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta" id="modal-meta">
+                    <span class="match" id="modal-match"></span>
+                    <span class="modal-tags" id="modal-tags"></span>
+                </div>
+                <p class="modal-description" id="modal-description"></p>
+                <div class="modal-metrics" id="modal-metrics"></div>
+                <div class="modal-actions">
+                    <button class="btn btn-primary" onclick="closeModal()">
+                        <i class="fas fa-play"></i> Continue Browsing
+                    </button>
+                    <button class="btn btn-icon">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <button class="btn btn-icon">
+                        <i class="fas fa-thumbs-up"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bio Modal -->
+    <div class="modal-overlay" id="bio-modal" onclick="closeBioModal(event)">
+        <div class="modal-content bio-modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeBioModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-header bio-header">
+                <div class="modal-header-content">
+                    <h1 class="modal-title">Vishal Prathush</h1>
+                    <div class="modal-subtitle">Product Manager</div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="modal-meta">
+                    <span class="match">98% Match</span>
+                    <span class="modal-tags">India | English, Hindi</span>
+                </div>
+                <p class="modal-description">
+                    A mechanical engineer turned product strategist with a passion for solving complex fintech puzzles.
+                    When not optimizing risk algorithms or designing loyalty loops, I am analyzing market trends or organizing tech bootcamps.
+                </p>
+                <div class="bio-highlights">
+                    <h3>Key Achievements</h3>
+                    <ul>
+                        <li><strong>The Stripe Saga:</strong> Halved manual reviews and accelerated payout speeds by <span class="highlight">65%</span> via A/B testing.</li>
+                        <li><strong>The Amazon Job:</strong> Improved accuracy by <span class="highlight">20%</span> in transaction risk investigations.</li>
+                        <li><strong>The PwC Protocol:</strong> Reduced review cycle time by <span class="highlight">15%</span> for fraud analysis.</li>
+                    </ul>
+                </div>
+                <div class="bio-tech-stack">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-tags">
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Tableau</span>
+                        <span class="skill-tag">Jira</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">MS Excel</span>
+                    </div>
+                </div>
+                <div class="modal-actions">
+                    <a href="https://www.linkedin.com/in/vishal-prathush-33596a212/" target="_blank" class="btn btn-primary">
+                        <i class="fab fa-linkedin"></i> Connect on LinkedIn
+                    </a>
+                    <a href="mailto:tbm26vishal.prathush@mastersunion.org" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i> Send Email
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>Questions? Contact me at <a href="mailto:tbm26vishal.prathush@mastersunion.org">tbm26vishal.prathush@mastersunion.org</a></p>
+            <div class="footer-links">
+                <a href="https://www.linkedin.com/in/vishal-prathush-33596a212/" target="_blank">LinkedIn</a>
+                <a href="#case-studies">Case Studies</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+            </div>
+            <p class="footer-copyright">VISHAL - Unlimited Case Studies, Products, and Strategies.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
